@@ -1,0 +1,6 @@
+{
+  "name": "Smart Krishi",
+  "description": "AI-powered agricultural guidance and food-security platform for Nepal with Nepali-first text chat, simulated voice helpline, crop-health photo check, live weather, and expert mentorship.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
